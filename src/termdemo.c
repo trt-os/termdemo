@@ -62,11 +62,11 @@ static void addressing(void) {
     heading("Cursor addressing");
     nl(); nl(); nl();                              // make room first, so nothing below can scroll the saved position away
     out("\x1b[3A\x1b[s");                         // up to the first of the three lines, save the cursor
-    out("\x1b[40C+---------+");
+    out("\x1b[56C+---------+");
     out("\x1b[1B\x1b[11D| moved   |");
     out("\x1b[1B\x1b[11D+---------+");
     out("\x1b[u");                                 // back to the saved position
-    out("A box drawn beside this text by moving the cursor, then restoring it.");
+    out("A box drawn beside this line by moving the cursor.");
     out("\x1b[3B\r");                             // down past the box
 }
 
